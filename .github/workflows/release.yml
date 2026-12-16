@@ -2,16 +2,22 @@ on:
   push:
     tags:
       - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Git tag to publish (for example, v0.2.7)
+        required: true
+        type: string
 
 jobs:
   homebrew:
     name: Release Zed Extension
     runs-on: ubuntu-latest
     steps:
-      - uses: huacnlee/zed-extension-action@v1
+      - uses: huacnlee/zed-extension-action@v2
         with:
           extension-name: r
-          # extension-path: extensions/${{ extension-name }}
+          tag: ${{ inputs.tag || github.ref_name }}
           push-to: ocsmit/extensions
         env:
           # the personal access token should have "repo" & "workflow" scopes
