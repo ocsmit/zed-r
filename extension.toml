@@ -26,7 +26,8 @@ path = "tree-sitter-markdown-inline"
 
 [language_servers.r_language_server]
 name = "r lsp"
-languages = ["R", "RMarkdown"]
+languages = ["R", "RMarkdown", "Quarto"]
 
 [language_servers.r_language_server.language_ids]
 "RMarkdown" = "rmarkdown"
+"Quarto" = "rmarkdown"
