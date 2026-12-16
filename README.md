@@ -12,7 +12,7 @@ Further information can be found at:
   - https://zed.dev/docs/languages/r
   - https://zed.dev/docs/repl
 
-# LSP
+# Getting Started
 
 The R packages `languageserver` and `lintr` are needed.
 
