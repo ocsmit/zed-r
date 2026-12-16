@@ -28,6 +28,7 @@ install.packages("lintr")
   **Note: macOS users will likely want to replace `ctrl` with `cmd`.**
 
 ```json
+[
   {
     "context": "Editor",
     "bindings": {
@@ -75,6 +76,7 @@ install.packages("lintr")
       ]
     }
   }
+]
 ```
 
 # Tasks for R (works with RStudio keybindings)
