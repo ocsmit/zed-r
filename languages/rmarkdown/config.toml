@@ -1,6 +1,6 @@
 name = "RMarkdown"
 grammar = "markdown"
-path_suffixes = ["Rmd", "rmd", "qmd"]
+path_suffixes = ["Rmd", "rmd"]
 line_comments = ["<!--", "# "]
 tab_size = 2
 autoclose_before = "$@=,}])"
